@@ -1,0 +1,12 @@
+[package]
+name = "fractal-explorer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bytemuck = { version = "1.25", features = ["derive"] }
+eframe = "0.38"
+
+[dev-dependencies]
+# Checks the shader in `cargo test`. Keep in step with the wgpu version eframe uses.
+naga = { version = "30", features = ["wgsl-in"] }
